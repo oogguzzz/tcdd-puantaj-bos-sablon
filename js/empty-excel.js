@@ -27,17 +27,17 @@
 
   const FILL_HEADER = { type: 'pattern', pattern: 'solid', fgColor: { argb: 'FFEDEDED' } };
   const FILL_WEEKEND = { type: 'pattern', pattern: 'solid', fgColor: { argb: 'FFD9D9D9' } };
-  const FILL_HOLIDAY = { type: 'pattern', pattern: 'solid', fgColor: { argb: 'FFBFBFBF' } };
+  const FILL_HOLIDAY = { type: 'pattern', pattern: 'solid', fgColor: { argb: 'FFD9D9D9' } };
   const FILL_SUMMARY = { type: 'pattern', pattern: 'solid', fgColor: { argb: 'FFF7F7F7' } };
 
   const FONT_TITLE = { name: 'Calibri', size: 10, bold: true };
   const FONT_SUBTITLE = { name: 'Calibri', size: 9, bold: true };
   const FONT_HEADER = { name: 'Calibri', size: 7.5, bold: true };
   const FONT_LABEL = { name: 'Calibri', size: 8, bold: true };
-  const FONT_LABEL_SM = { name: 'Calibri', size: 7, bold: true };
+  const FONT_LABEL_SM = { name: 'Calibri', size: 7.5, bold: true };
   const FONT_DATA = { name: 'Calibri', size: 9, bold: false };
   const FONT_DATA_BOLD = { name: 'Calibri', size: 9, bold: true };
-  const FONT_TAG = { name: 'Calibri', size: 7, bold: true };
+  const FONT_TAG = { name: 'Calibri', size: 8, bold: true };
 
   function applyBoxBorder(ws, r1, c1, r2, c2, borderStyle) {
     for (let r = r1; r <= r2; r++) {
@@ -485,10 +485,10 @@
         dateCell.value = HolidaysTR.formatDateTR(year, monthIndex, d, true);
         if (isHol) {
           dateCell.fill = FILL_HOLIDAY;
-          dateCell.font = { name: 'Calibri', size: 8.5, bold: true };
+          dateCell.font = { name: 'Calibri', size: 8, bold: true };
         } else if (isWknd) {
           dateCell.fill = FILL_WEEKEND;
-          dateCell.font = { name: 'Calibri', size: 8.5, bold: true };
+          dateCell.font = { name: 'Calibri', size: 8, bold: true };
         }
       }
     }

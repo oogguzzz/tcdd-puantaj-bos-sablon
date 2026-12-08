@@ -26,8 +26,8 @@ test('Boş Excel şablonu hafta sonu ve resmi tatilleri gri işaretleyerek 2 say
   assert.ok(ws1);
   assert.ok(ws2);
 
-  // 29 Ekim 2026 (sağ yarıda: 17 + 12 = 29 -> satır 9 + 12*2 = 33) resmi tatil gri (#BFBFBF)
-  assert.equal(ws1.getCell('P33').fill.fgColor.argb, 'FFBFBFBF');
+  // 29 Ekim 2026 (sağ yarıda: 17 + 12 = 29 -> satır 9 + 12*2 = 33) resmi tatil gri (#D9D9D9)
+  assert.equal(ws1.getCell('P33').fill.fgColor.argb, 'FFD9D9D9');
   assert.equal(ws1.getCell('Q33').value, '29 EKİM');
 
   // Veri hücreleri boş olmalı
