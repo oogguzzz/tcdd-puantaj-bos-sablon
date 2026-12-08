@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TCDD Boş Puantaj Şablonu (4011) İndir</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <h1>TCDD Boş Puantaj Şablonu (4011)</h1>
+        <p>Seçtiğiniz ay için hafta sonları ve resmi tatilleri gri işaretli boş 2 sayfalı Excel (.xlsx) şablonu indirin.</p>
+      </div>
+      <button type="button" class="btn btn-success" id="btnDownload">Boş Excel Şablonunu (.xlsx) İndir</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div class="card-title">Ay, Yıl ve İsteğe Bağlı Personel Bilgileri</div>
+      <div class="form-grid">
+        <div class="field">
+          <label for="selMonth">Ay</label>
+          <select id="selMonth"></select>
+        </div>
+        <div class="field">
+          <label for="inpYear">Yıl</label>
+          <input type="number" id="inpYear" min="2020" max="2040" />
+        </div>
+        <div class="field">
+          <label for="inpAdSoyad">Adı Soyadı (İsteğe Bağlı)</label>
+          <input type="text" id="inpAdSoyad" placeholder="Boş bırakılabilir" />
+        </div>
+        <div class="field">
+          <label for="inpPersonelNo">Personel No (İsteğe Bağlı)</label>
+          <input type="text" id="inpPersonelNo" placeholder="Boş bırakılabilir" />
+        </div>
+        <div class="field">
+          <label for="inpSicilNo">Sicil No (İsteğe Bağlı)</label>
+          <input type="text" id="inpSicilNo" placeholder="Boş bırakılabilir" />
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-title">Seçilen Ayın Takvim Önizlemesi (Gri: Hafta Sonu / Koyu Gri: Resmi Tatil)</div>
+      <p class="muted" style="margin-top:0;">
+        Resmi tatil olmayan bir günü de tatil olarak işaretlemek isterseniz üzerine tıklayıp işaretleyebilirsiniz.
+      </p>
+      <div class="day-list" id="dayList"></div>
+    </section>
+  </main>
+
+  <script src="vendor/exceljs.min.js"></script>
+  <script src="js/holidays-tr.js"></script>
+  <script src="js/empty-excel.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
